@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Maulana Muhammad Sharif Uddin</title>
+    <style>
+        body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; margin: 0; padding: 0; text-align: center; background-color: #f0f2f5; color: #333; }
+        header { background: linear-gradient(135deg, #1a2a6c, #b21f1f, #fdbb2d); color: white; padding: 50px 20px; box-shadow: 0 4px 10px rgba(0,0,0,0.2); }
+        .container { max-width: 600px; margin: -30px auto 40px; background: white; padding: 30px; border-radius: 15px; box-shadow: 0 10px 25px rgba(0,0,0,0.1); }
+        <img src=" <img src="Desktop/Sharif Uddin.jpg"/>
+        .arabic { font-size: 1.8em; color: #ffd700; margin-bottom: 10px; font-weight: bold; }
+        h1 { font-size: 1.5em; margin: 5px 0; }
+        .profession { font-size: 1.2em; color: #555; margin-top: 10px; font-weight: bold; border-bottom: 2px solid #eee; display: inline-block; padding-bottom: 5px; }
+        
+        .contact-section { margin-top: 30px; display: grid; grid-template-columns: 1fr 1fr; gap: 15px; }
+        .btn { padding: 12px; text-decoration: none; color: white; border-radius: 8px; font-weight: bold; transition: 0.3s; font-size: 0.9em; text-align: center; }
+        .fb { background: #1877F2; }
+        .insta { background: #E4405F; }
+        .mail { background: #EA4335; }
+        .phone { background: #25D366; }
+        .btn:hover { transform: translateY(-3px); opacity: 0.9; }
+
+        .qr-card { margin-top: 40px; padding: 20px; border: 1px dashed #ccc; border-radius: 10px; background: #fafafa; }
+        .qr-code { width: 150px; height: 150px; margin: 10px 0; }
+        
+        footer { margin-bottom: 30px; color: #777; font-size: 0.8em; }
+    </style>
+</head>
+<body>
+
+    
+<header>
+    <div class="arabic">مولانا محمد شريف الدين (مد ظله العالي)</div>
+    <h1>Maulana Muhammad Sharif Uddin (M.Z.A)</h1>
+    <h1>মাওলানা মুহাম্মদ শরিফ উদ্দিন (মা.জি.য়া)</h1>
+    <img src="Sharif Uddin.jpg" alt="Profile Picture"with="15500"height="100"class="profile-img"><p>Engineer | মাস্কট, ওমান</p>
+</header>
+
+<div class="container">
+    <div class="profession">Engineer & Islamic Scholar</div>
+    <p>ইঞ্জিনিয়ারিং এবং ধর্মীয় শিক্ষা—উভয় ক্ষেত্রে সেবার মানসে নিয়োজিত।</p>
+
+    <div class="contact-section">
+        <a href="https://www.facebook.com/sharif.uddin.102361" class="btn fb" target="_blank">Facebook</a>
+        <a href="https://www.instagram.com/sharif.etc?igsh=bXltYjczazlsMTBn" class="btn insta" target="_blank">Instagram</a>
+        <a href="mailto:sharif.etc@gmail.com" class="btn mail">Email</a>
+        <a href="tel:+96893276731" class="btn phone">Call Now</a>
+    </div>
+
+    <div class="qr-card">
+        <p style="margin-top:0;"><strong>Scan to Visit My Profile</strong></p>
+        <img src="https://api.qrserver.com/v1/create-qr-code/?size=150x150&data=https://www.facebook.com/sharif.uddin.102361" alt="QR Code" class="qr-code">
+        <p style="font-size: 12px; color: #888;">স্মার্টফোনের ক্যামেরা দিয়ে স্ক্যান করুন</p>
+    </div>
+</div>
+
+<footer>
+    &copy; 2026 Maulana Muhammad Sharif Uddin. All Rights Reserved.
+</footer>
+
+</body>
+</html>
